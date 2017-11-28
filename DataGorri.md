@@ -1,4 +1,5 @@
 DataGorri is an application used to extract data from tables located on websites. To achieve this, two steps are necessary:
 * Create a page model to define the content in which one is interested in.
 * Collect links of websites that should be scraped.
+
 The first step is handled by the DataGorri's modeler. Here, the user inspects a website's structure to define the contents in which she is interested in. For this, the modeler displays all tables on this page. The user then simply selects the desired contents of one or more tables and creates a page model for this specific page structure. This model then can be used for all pages with similar structure. The second step is collecting one or more URLs that should be scraped with the page model. After both steps, the scraping result can now be generated and saved to a .CSV (Microsoft Excel compatible) file.
