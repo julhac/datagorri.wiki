@@ -1,4 +1,4 @@
-Welcome to the DataGorri wiki!
+# Welcome to the DataGorri wiki!
 
 ## Contents
 1. DataGorri
