@@ -28,7 +28,7 @@ http://example.example/?id=20
 Pressing "ADD" will then create the URLs and add them to the link list.
 
 ## Scrape bar
-This bar can be used to give the result a user-defined name. The result will be saved to a .CSV file, which is Microsoft Excel compatible. The default name is "resul" concatenated with a timestamp.
+This bar can be used to give the result a user-defined name. The result will be saved to a .CSV file, which is Microsoft Excel compatible. The default name is "result" concatenated with a timestamp.
 [[https://github.com/julhac/datagorri/blob/master/docs/wiki/scrapebar.png|alt=Scrape bar]]
 
 ## Log console
